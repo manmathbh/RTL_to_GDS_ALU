@@ -1,0 +1,26 @@
+seed = 169552957
+VCD info: dumpfile simulation/alu_wave.vcd opened for output.
+------------------------------------------------------------
+opcode 0 : 433 vectors
+opcode 1 : 402 vectors
+opcode 2 : 405 vectors
+opcode 3 : 406 vectors
+opcode 4 : 413 vectors
+opcode 5 : 422 vectors
+opcode 6 : 416 vectors
+opcode 7 : 449 vectors
+opcode 8 : 442 vectors
+opcode 9 : 423 vectors
+opcode a : 479 vectors
+opcode b : 402 vectors
+opcode c : 414 vectors
+opcode d : 418 vectors
+opcode e : 401 vectors
+opcode f : 396 vectors
+------------------------------------------------------------
+directed vectors : 1721
+random vectors   : 5000
+idle-cycle checks: 1231
+errors           : 0
+RESULT: PASS
+testbench/alu_16bit_tb.v:302: $finish called at 79527000 (1ps)

@@ -1,0 +1,11 @@
+########## IR report #################
+Net              : VPWR
+Corner           : nom_tt_025C_1v80
+Total power      : 1.35e-03 W
+Supply voltage   : 1.80e+00 V
+Worstcase voltage: 1.80e+00 V
+Average voltage  : 1.80e+00 V
+Average IR drop  : 3.40e-05 V
+Worstcase IR drop: 1.18e-04 V
+Percentage drop  : 0.01 %
+######################################
